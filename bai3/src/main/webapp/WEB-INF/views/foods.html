@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Danh sách món ăn</h1>
+<table>
+    <thead>
+    <tr>
+        <th>Tên</th>
+        <th>Loại</th>
+        <th>Giá</th>
+        <th>Ảnh</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="food : ${foods}">
+        <td th:text="${food.name}"></td>
+        <td th:text="${food.category}"></td>
+        <td th:text="${food.price}"></td>
+        <td>
+            <img style="width: 50px; height: 50px" th:src="${food.imageUrl}" alt="Khong co anh">
+        </td>
+    </tr>
+    </tbody>
+</table>
+<a th:href="@{/foods/add}">Thêm món ăn</a>
+</body>
+</html>

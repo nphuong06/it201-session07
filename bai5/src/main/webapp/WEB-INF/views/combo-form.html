@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>Tạo Siêu Combo</h2>
+<form th:action="@{/combo/add}" th:object="${comboDTO}" method="post" enctype="multipart/form-data">
+    <!-- Tên combo -->
+    <input type="text" th:field="*{name}" placeholder="Tên combo"/>
+
+    <h3>Chọn món:</h3>
+    <!-- Checkbox -->
+    <input type="checkbox" th:field="*{items}" value="Phở"/> Phở
+    <input type="checkbox" th:field="*{items}" value="Bún"/> Bún
+    <input type="checkbox" th:field="*{items}" value="Cơm"/> Cơm
+    <input type="checkbox" th:field="*{items}" value="Trà sữa"/> Trà sữa
+    <br><br>
+    <!-- Upload file -->
+    <input type="file" th:field="*{file}"/>
+    <br><br>
+    <button type="submit">Tạo combo</button>
+</form>
+<!-- Hiển thị lỗi -->
+<p style="color:red" th:text="${error}"></p>
+
+<!-- Hiển thị thành công -->
+<p style="color:green" th:text="${message}"></p>
+</body>
+</html>

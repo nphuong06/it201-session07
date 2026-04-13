@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Thông tin chi tiết</h1>
+<p>Tên: <span th:text="${food.name}"></span></p>
+<p>Loại: <span th:text="${food.category}"></span></p>
+<p>Giá: <span th:text="${food.price}"></span></p>
+<p>Ảnh: <img style="width: 200px; height: 200px;" th:src="${food.imageUrl}" alt="Ảnh món ăn"></p>
+</body>
+</html>

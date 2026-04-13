@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form method="post" th:action="@{/save}" th:object="${restaurant}">
+    <label for="name">Tên của hàng</label>
+    <input th:field="*{name}" type="text" name="name" id="name">
+    <br>
+    <label for="phone">Số điện thoại</label>
+    <input th:field="*{phone}" type="text" name="phone" id="phone">
+    <br>
+    <label for="active">Đang mở cửa</label>
+    <input th:field="*{active}" type="checkbox" name="active" id="active">
+    <br>
+    <button type="submit">Lưu thông tin</button>
+</form>
+</body>
+</html>
